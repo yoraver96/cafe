@@ -8,13 +8,13 @@ import Footer from "./Footer.jsx";
 
 import { db } from "./firebase.js";
 import { ref, push, onValue } from "firebase/database";
-
 const initialMenu = [
-  { name: "Pizza", price: 499, image: "/src/assets/pizza.jpg" },
-  { name: "Pasta", price: 299, image: "/src/assets/pasta.jpg" },
-  { name: "Burger", price: 199, image: "/src/assets/burger.jpg" },
-  { name: "Cappuccino", price: 149, image: "/src/assets/cappuccino.jpg" },
+  { name: "Pizza", price: 499, image: "/images/pizza.jpg" },
+  { name: "Pasta", price: 299, image: "/images/pasta.jpg" },
+  { name: "Burger", price: 199, image: "/images/burger.jpg" },
+  { name: "Cappuccino", price: 149, image: "/images/cappuccino.jpg" },
 ];
+
 
 function App() {
   const [cart, setCart] = useState([]);
